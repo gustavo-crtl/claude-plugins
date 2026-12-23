@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "gustavojuvencio",
+  "description": "Three plugins for people building sites and apps with AI: plan before you start, understand while you build, check before you launch.",
+  "owner": {
+    "name": "Gustavo Juvencio",
+    "url": "https://gustavojuvencio.com"
+  },
+  "plugins": [
+    {
+      "name": "site-builder",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/gustavo-crtl/claude-site-builder.git",
+        "path": "plugins/site-builder"
+      },
+      "homepage": "https://github.com/gustavo-crtl/claude-site-builder",
+      "description": "Antes de começar: entrevista ou site de referência → o que usar em cada parte, custo por mês, passo a passo e checklist jurídico. Projeto independente, sem vínculo com a Anthropic."
+    },
+    {
+      "name": "dev-explained",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/gustavo-crtl/claude-dev-explained.git",
+        "path": "plugins/dev-explained"
+      },
+      "homepage": "https://github.com/gustavo-crtl/claude-dev-explained",
+      "description": "While you build: explains 21 coding words (API, deploy, RLS...) by pointing at the files of your own project. Independent project, not affiliated with Anthropic."
+    },
+    {
+      "name": "app-safety",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/gustavo-crtl/claude-app-safety.git",
+        "path": "plugins/app-safety"
+      },
+      "homepage": "https://github.com/gustavo-crtl/claude-app-safety",
+      "description": "Before you launch: reads your local code and reports 20 silent security flaws and 7 privacy and consumer-law gaps for Brazil, with evidence and fixes. Independent project, not affiliated with Anthropic."
+    }
+  ]
+}
